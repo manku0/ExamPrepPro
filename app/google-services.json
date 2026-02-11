@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "343119530309",
+    "project_id": "exam-prep-pro-4be06",
+    "storage_bucket": "exam-prep-pro-4be06.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:343119530309:android:776df452da6e696575d62c",
+        "android_client_info": {
+          "package_name": "com.maya.exampreppro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7FtlGWTGMZeDclb231SdtXNp2Mrq03jU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

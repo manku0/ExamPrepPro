@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/backgroundColor"
+    tools:context=".Exams">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add Exam Details"
+            android:textColor="@color/glowColor"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            android:layout_marginBottom="30dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Category"
+            android:textColor="#F6F4F4"
+            android:textSize="14sp"
+            android:layout_marginBottom="5dp"/>
+
+        <Spinner
+            android:id="@+id/spinnerCategory"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:textColor="#F6F4F4"
+            android:backgroundTint="@color/white"
+            android:layout_marginBottom="15dp"/>
+
+        <EditText
+            android:id="@+id/etExamName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Exam Name (e.g., JEE Advanced)"
+            android:textColor="@color/white"
+            android:textColorHint="#FAF6F6"
+            android:layout_marginBottom="10dp"
+            android:backgroundTint="@color/glowColor"/>
+
+        <EditText
+            android:id="@+id/etExamDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Detailed Description"
+            android:textColor="@color/white"
+            android:textColorHint="#888888"
+            android:layout_marginBottom="10dp"
+            android:minLines="3"
+            android:gravity="top"
+            android:backgroundTint="@color/glowColor"/>
+
+        <EditText
+            android:id="@+id/etTotalQuestions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Total Questions"
+            android:textColor="@color/white"
+            android:textColorHint="#888888"
+            android:layout_marginBottom="10dp"
+            android:backgroundTint="@color/glowColor"/>
+
+        <EditText
+            android:id="@+id/etLastCutoff"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Last Year Cutoff"
+            android:textColor="@color/white"
+            android:textColorHint="#888888"
+            android:layout_marginBottom="30dp"
+            android:backgroundTint="@color/glowColor"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnUploadExam"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Upload Exam Info"
+            android:textColor="@color/white"
+            android:background="@drawable/glowing_button"
+            android:textStyle="bold"
+            android:textSize="16sp"/>
+
+    </LinearLayout>
+</ScrollView>

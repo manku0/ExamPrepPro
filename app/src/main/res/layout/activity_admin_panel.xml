@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Admin Panel"
+            android:textColor="@color/glowColor"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/option_background"
+            android:padding="12dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CURRENT SELECTION"
+                android:textColor="@color/glowColor"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tvSelectedInfo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Category: Not Selected | Exam: Not Selected"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Category"
+            android:textColor="@color/white"
+            android:layout_marginBottom="5dp"/>
+
+        <Spinner
+            android:id="@+id/spinnerCategory"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:backgroundTint="@color/white"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Exam"
+            android:textColor="@color/white"
+            android:layout_marginBottom="5dp"/>
+
+        <Spinner
+            android:id="@+id/spinnerExam"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:backgroundTint="@color/white"
+            android:layout_marginBottom="10dp"/>
+
+        <EditText
+            android:id="@+id/etSetId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Set ID (e.g., Set 1, Set 2)"
+            android:textColor="@color/white"
+            android:textColorHint="#888888"
+            android:background="@drawable/edittext_bg"
+            android:padding="12dp"
+            android:layout_marginBottom="20dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#33FFFFFF"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bulk Upload (JSON Format)"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:layout_marginBottom="5dp"/>
+
+        <EditText
+            android:id="@+id/etBulkQuestions"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:hint='[\n  {\n    "question": "Sample?",\n    "optionA": "A",\n    "optionB": "B",\n    "optionC": "C",\n    "optionD": "D",\n    "correctAnswer": 1,\n    "solution": "Exp"\n  }\n]'
+            android:textColor="@color/white"
+            android:textColorHint="#555555"
+            android:gravity="top"
+            android:background="@drawable/edittext_bg"
+            android:padding="10dp"
+            android:inputType="textMultiLine"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnBulkUpload"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Bulk Upload Questions"
+            android:backgroundTint="#FF9800"
+            android:textColor="@color/white"
+            android:layout_marginBottom="30dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#33FFFFFF"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Single Upload"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:layout_marginBottom="10dp"/>
+
+        <EditText
+            android:id="@+id/etQuestion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Question text"
+            android:textColor="@color/white"
+            android:textColorHint="#888888"
+            android:layout_marginBottom="10dp"/>
+
+        <EditText
+            android:id="@+id/etOptionA"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Option A"
+            android:textColor="@color/white"
+            android:textColorHint="#888888"
+            android:layout_marginBottom="5dp"/>
+
+        <EditText
+            android:id="@+id/etOptionB"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Option B"
+            android:textColor="@color/white"
+            android:textColorHint="#888888"
+            android:layout_marginBottom="5dp"/>
+
+        <EditText
+            android:id="@+id/etOptionC"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Option C"
+            android:textColor="@color/white"
+            android:textColorHint="#888888"
+            android:layout_marginBottom="5dp"/>
+
+        <EditText
+            android:id="@+id/etOptionD"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Option D"
+            android:textColor="@color/white"
+            android:textColorHint="#888888"
+            android:layout_marginBottom="10dp"/>
+
+        <EditText
+            android:id="@+id/etCorrectAnswer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Correct Option (1, 2, 3, or 4)"
+            android:inputType="number"
+            android:textColor="@color/white"
+            android:textColorHint="#888888"
+            android:layout_marginBottom="10dp"/>
+
+        <EditText
+            android:id="@+id/etSolution"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Solution Explanation"
+            android:textColor="@color/white"
+            android:textColorHint="#888888"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btnUpload"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Upload Single Question"
+            android:backgroundTint="#2196F3"
+            android:textColor="@color/white"/>
+
+    </LinearLayout>
+</ScrollView>
